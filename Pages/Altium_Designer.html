@@ -54,51 +54,53 @@
 <table class=none>
 
 <!--  System - General  ——————————————————————————————————————————————————————-->
-<tr><th colspan=3>	<hr>
+<tr><th colspan=3><hr>
 <tr><th colspan=2> System – General
 
-<tr><th class=subhead colspan=2> Startup
-<tr><td style="width:4%"> &#9745; <td> Reopen Last Project Group
-<tr><td> &#9745; <td> Open Home page on start	<td> Домик рядом с шестерёнкой
-<tr><td> &#9745; <td> Show startup screen <td style="width:50%"> Можно смотреть процесс загрузки
+<tr><th class=subhead colspan=2>Startup
+<tr><td style="width:4%">&#9745; <td> Reopen Last Project Group	<td style="width:50%"> Открывать последнюю сохранённую группу проектов
+<tr><td>&#9745;	<td> Open Home page on start	<td> Показывать страницу Home ("домик" рядом с "шестерёнкой", если авторизоваться на сайте Altium)
+<tr><td>&#9745;	<td> Show startup screen		<td> Показывать стартовую картинку и процесс загрузки
 
 <tr><th class=subhead colspan=2> General
-<tr><td> &#9745; <td> Monitor clipboard content within this application only	
-<tr><td> &#9745; <td> Use Left/Right selection
+<tr><td>&#9745;	<td> Monitor clipboard content within this application only	<td> Отслеживать совместимость данных в буфере обмена с Altium Designer
+<tr><td>&#9745;	<td> Use Left/Right selection	<td> Использовать выделение слева направо (внутренняя область) и справа налево (касающееся прямоугольника)
 
 <tr><th class=subhead colspan=2> Reload Documents Modified outside of Altium Designer
-<tr><td> &#9673; <td> Ask User
+<tr><td>&#9675;	<td> Never 
+<tr><td>&#9673;	<td> Ask User
 <tr><td class=right> &#9745; <td> Only if Document is modified
+<tr><td>&#9675;	<td> Always 
 
 <tr><th class=subhead colspan=2> Localization
-<tr><td> &#9744; <td> Use localized resources	<td> Не использовать перевод интерфейса на системный язык компьютера
+<tr><td>&#9744;	<td> Use localized resources	<td> Не использовать перевод интерфейса на системный язык компьютера
 
 <tr><th class=subhead colspan=2> Advanced 		<td> Кнопка справа внизу, упорядочить по Preference Name
-												<br> Можно смотреть категории All, Modified, Open Beta
-<tr><td> &#9744; <td> EDMS.ConnectivityMonitor	<td> Отключить монитор соединения с сервером
-<tr><td> &#9745; <td> Legacy.MainWindowCaption	<td> Показывать полный путь в заголовке
-<tr><td> &#9745; <td> LibraryHealth
-<tr><td> &#9745; <td> MBS.PlaceWire				<td> Разрешить размещать связи в мультиплатных схемах
-<tr><td> 1	<td> PCB.ComponentSelection	
+												<br> Можно смотреть категории All, Modified, Open Beta 
+<tr><td>&#9744; <td> EDMS.ConnectivityMonitor	<td> Отключить монитор соединения с сервером
+<tr><td>&#9745; <td> Legacy.MainWindowCaption	<td> Показывать полный путь в заголовке
+<tr><td>&#9745; <td> LibraryHealth
+<tr><td>&#9745; <td> MBS.PlaceWire				<td> Разрешить размещать связи в мультиплатных схемах
+<tr><td>1	<td> PCB.ComponentSelection	
 			<td> 0 legasy mode: combines geometries from all layers exsept the Silkscreen Designator and Comment strings
 			<br> 1 by layer mode: use the geometries from the first of the layers: Courtyard; 3D Body; Silkscreen plus Copper; Copper 
 			<br> 2 by graphic mode: combines the geometries on Courtyard, Silkscreen, 3D Body and Copper. String are excluded.
 
-<tr><td> &#9745; <td> PCB.FootprintParameters		<td> Использовать параметры в футпринтах
-<tr><td> &#9745; <td> PCB.LayerDrawingOrder.ProperMultilayer	<td> Переходные отверстия не будут скрыты под полигонами или дорожками
-<tr class=note><td> &#9745; <td> PCB.OpenCascadeLatestVersion	<td> Чтобы не выводил прозрачные платы в 3D 
-<tr class=note><td> &#9745; <td> PCB.PasteMask.Percentage		<td> Разрешить установку размера маски пасты в % от площади площадки
-													<br> (установка в мм тоже работает)
-<tr><td> &#9745; <td> PCB.Polygon.AdvancedPour		<td> True Arc требует работу продвинутого движка полигонов 
-<tr><td> &#9745; <td> PCB.Rendering.DrawArcBaseGeometry <td> Чтобы рисовать настоящие дуги вместо аппроксимации отрезками
-<tr><td> &#9745;? <td> PCB.Text.TTFontSaving		<td> Сохранять шрифт внутри файла платы
-<tr><td> &#9745; <td> PCB.Wirebonding				<td> Создавать соединения проволочками
-<tr><td> &#9744; <td> Schematic.UI.ShowMoreOrLessParameters	<td> Не показывать больше или меньше параметров
-<tr><td> &#9744;? <td> System.ConstraintManager		<td> пока не разрешить Constraint Manager
-<tr><td> &#9745; <td> System.UI.IPP.ShowUniqueID	<td> Показывать UniqueID в свойствах 
-<tr><td> &#9745; <td> UI.DisableFractalMode			<td> Панели группируются во вкладках, а не одна над другой
-<tr><td> &#9744; <td> UI.PanelToDoList				<td> не Разрешить ToDo List панель (не пользуюсь)
-<tr><td> &#9744; <td> UI.UseActiveBar				<td> Запретить ActiveBar в рабочей области
+<tr><td>&#9745; <td> PCB.FootprintParameters				<td> Использовать параметры в футпринтах
+<tr><td>&#9745; <td> PCB.LayerDrawingOrder.ProperMultilayer	<td> Переходные отверстия не будут скрыты под полигонами или дорожками
+<tr class=note><td>&#9745; <td> PCB.OpenCascadeLatestVersion	<td> Чтобы не выводил прозрачные платы в 3D 
+<tr class=note><td>&#9745; <td> PCB.PasteMask.Percentage		<td> Разрешить установку размера маски пасты в % от площади площадки
+												<br> (установка в мм тоже работает)
+<tr><td>&#9745; <td> PCB.Polygon.AdvancedPour	<td> True Arc требует работу продвинутого движка полигонов 
+<tr><td>&#9745; <td> PCB.Rendering.DrawArcBaseGeometry <td> Чтобы рисовать настоящие дуги вместо аппроксимации отрезками
+<tr><td>&#9745;? <td> PCB.Text.TTFontSaving		<td> Сохранять шрифт внутри файла платы
+<tr><td>&#9745; <td> PCB.Wirebonding			<td> Создавать соединения проволочками
+<tr><td>&#9744; <td> Schematic.UI.ShowMoreOrLessParameters	<td> Не показывать больше или меньше параметров
+<tr><td>&#9744;? <td> System.ConstraintManager	<td> пока не разрешить Constraint Manager
+<tr><td>&#9745; <td> System.UI.IPP.ShowUniqueID	<td> Показывать UniqueID в свойствах 
+<tr><td>&#9745; <td> UI.DisableFractalMode		<td> Панели группируются во вкладках, а не одна над другой
+<tr><td>&#9744; <td> UI.PanelToDoList			<td> не Разрешить ToDo List панель (не пользуюсь)
+<tr><td>&#9744; <td> UI.UseActiveBar			<td> Запретить ActiveBar в рабочей области
 
 <!--  System - View  —————————————————————————————————————————————————————————-->
 <tr><th colspan=3> <hr>
