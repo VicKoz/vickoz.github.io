@@ -49,155 +49,178 @@
 
 <h3><a id="settings"></a> Настройки </h3>
 
+<p class=note> Здесть показаны настройки Altium Designer, которые я использую.
 <p> Tools → Preferences
-
 <table class=none>
 
 <!--  System - General  ——————————————————————————————————————————————————————-->
-<tr><th colspan=3><hr>
-<tr><th colspan=2> System – General
+<tr><th colspan=2><hr>
+<tr><th colspan=2> System &ndash; General
 
-<tr><th class=subhead colspan=2>Startup
-<tr><td style="width:4%">&#9745; <td> Reopen Last Project Group	<td style="width:50%"> Открывать последнюю сохранённую группу проектов
-<tr><td>&#9745;	<td> Open Home page on start	<td> Показывать страницу Home ("домик" рядом с "шестерёнкой", если авторизоваться на сайте Altium)
-<tr><td>&#9745;	<td> Show startup screen		<td> Показывать стартовую картинку и процесс загрузки
+<tr><th class=subhead colspan=2> Startup
+
+<tr><td style="width:50%"> &#9745; Reopen Last Project Group	<td style="width:50%"> Открывать последнюю сохранённую группу проектов
+<tr><td> &#9744; Open Home page on start	<td> Не показывать страницу Home ("домик" рядом с "шестерёнкой", если авторизоваться на сайте Altium)
+<tr><td> &#9745; Show startup screen		<td> Показывать стартовую картинку и процесс загрузки
 
 <tr><th class=subhead colspan=2> General
-<tr><td>&#9745;	<td> Monitor clipboard content within this application only	<td> Отслеживать совместимость данных в буфере обмена с Altium Designer
-<tr><td>&#9745;	<td> Use Left/Right selection	<td> Использовать выделение слева направо (внутренняя область) и справа налево (касающееся прямоугольника)
+<tr><td> &#9745; Monitor clipboard content within this application only	<td> Отслеживать совместимость данных в буфере обмена с Altium Designer
+<tr><td> &#9745; Use Left/Right selection	<td> Использовать выделение слева направо (внутренняя область) и справа налево (касающееся прямоугольника)
 
 <tr><th class=subhead colspan=2> Reload Documents Modified outside of Altium Designer
-<tr><td>&#9675;	<td> Never 
-<tr><td>&#9673;	<td> Ask User
-<tr><td class=right> &#9745; <td> Only if Document is modified
-<tr><td>&#9675;	<td> Always 
+<tr><td> &#9675; Never
+<tr><td> &#9673; Ask User
+<tr><td> &nbsp; &nbsp; &#9745; Only if Document is modified
+<tr><td> &#9675; Always
 
 <tr><th class=subhead colspan=2> Localization
-<tr><td>&#9744;	<td> Use localized resources	<td> Не использовать перевод интерфейса на системный язык компьютера
+<tr><td> &#9744; Use localized resources	<td> Не использовать перевод интерфейса на системный язык компьютера
 
-<tr><th class=subhead colspan=2> Advanced 		<td> Кнопка справа внизу, упорядочить по Preference Name
-												<br> Можно смотреть категории All, Modified, Open Beta 
-<tr><td>&#9744; <td> EDMS.ConnectivityMonitor	<td> Отключить монитор соединения с сервером
-<tr><td>&#9745; <td> Legacy.MainWindowCaption	<td> Показывать полный путь в заголовке
-<tr><td>&#9745; <td> LibraryHealth
-<tr><td>&#9745; <td> MBS.PlaceWire				<td> Разрешить размещать связи в мультиплатных схемах
-<tr><td>1	<td> PCB.ComponentSelection	
-			<td> 0 legasy mode: combines geometries from all layers exsept the Silkscreen Designator and Comment strings
-			<br> 1 by layer mode: use the geometries from the first of the layers: Courtyard; 3D Body; Silkscreen plus Copper; Copper 
-			<br> 2 by graphic mode: combines the geometries on Courtyard, Silkscreen, 3D Body and Copper. String are excluded.
-
-<tr><td>&#9745; <td> PCB.FootprintParameters				<td> Использовать параметры в футпринтах
-<tr><td>&#9745; <td> PCB.LayerDrawingOrder.ProperMultilayer	<td> Переходные отверстия не будут скрыты под полигонами или дорожками
-<tr class=note><td>&#9745; <td> PCB.OpenCascadeLatestVersion	<td> Чтобы не выводил прозрачные платы в 3D 
-<tr class=note><td>&#9745; <td> PCB.PasteMask.Percentage		<td> Разрешить установку размера маски пасты в % от площади площадки
-												<br> (установка в мм тоже работает)
-<tr><td>&#9745; <td> PCB.Polygon.AdvancedPour	<td> True Arc требует работу продвинутого движка полигонов 
-<tr><td>&#9745; <td> PCB.Rendering.DrawArcBaseGeometry <td> Чтобы рисовать настоящие дуги вместо аппроксимации отрезками
-<tr><td>&#9745;? <td> PCB.Text.TTFontSaving		<td> Сохранять шрифт внутри файла платы
-<tr><td>&#9745; <td> PCB.Wirebonding			<td> Создавать соединения проволочками
-<tr><td>&#9744; <td> Schematic.UI.ShowMoreOrLessParameters	<td> Не показывать больше или меньше параметров
-<tr><td>&#9744;? <td> System.ConstraintManager	<td> пока не разрешить Constraint Manager
-<tr><td>&#9745; <td> System.UI.IPP.ShowUniqueID	<td> Показывать UniqueID в свойствах 
-<tr><td>&#9745; <td> UI.DisableFractalMode		<td> Панели группируются во вкладках, а не одна над другой
-<tr><td>&#9744; <td> UI.PanelToDoList			<td> не Разрешить ToDo List панель (не пользуюсь)
-<tr><td>&#9744; <td> UI.UseActiveBar			<td> Запретить ActiveBar в рабочей области
+<tr><th class=subhead colspan=2> Advanced
+<tr><td class=note colspan=2> 
+		Кнопка Advanced расположена справа внизу.
+		Упорядочить настройки по Preference Name. 
+		Можно смотреть категории All, Modified, Open Beta. 
+		Ниже описаны некоторые настройки, в том числе все изменённые. 
+<tr><td> &#9744; EDMS.ConnectivityMonitor	<td> Отключить монитор соединения с сервером
+<tr><td> &#9745; Legacy.MainWindowCaption	<td> Показывать полный путь в заголовке
+<tr><td class=note> &#9745; LibraryHealth
+<tr><td> &#9745; MBS.PlaceWire				<td> Разрешить размещать связи в мультиплатных схемах
+<tr><td> 1 PCB.ComponentSelection	
+		<td> 0 legasy mode: combines geometries from all layers exsept the Silkscreen Designator and Comment strings
+		<br> 1 by layer mode: use the geometries from the first of the layers: Courtyard; 3D Body; Silkscreen plus Copper; Copper 
+		<br> 2 by graphic mode: combines the geometries on Courtyard, Silkscreen, 3D Body and Copper. String are excluded.
+<tr><td class=note> &#9745; PCB.FootprintParameters	<td> Использовать параметры в футпринтах
+<tr><td class=note> &#9745; PCB.LayerDrawingOrder.ProperMultilayer	<td> Переходные отверстия не будут скрыты под полигонами или дорожками
+<tr class=note><td> &#9745; PCB.OpenCascadeLatestVersion	<td> Чтобы не выводил прозрачные платы в 3D 
+<tr class=note><td> &#9745; PCB.PasteMask.Percentage	<td> Разрешить установку размера маски пасты в % от площади площадки
+														<br> (установка в мм тоже работает)
+<tr><td> &#9745; PCB.Polygon.AdvancedPour				<td> True Arc требует работу продвинутого движка полигонов 
+<tr><td> &#9745; PCB.Rendering.DrawArcBaseGeometry 		<td> Чтобы рисовать настоящие дуги вместо аппроксимации отрезками
+<tr><td class=note> &#9745; ? PCB.Text.TTFontSaving		<td> Сохранять шрифт внутри файла платы
+<tr><td class=note> &#9745; PCB.Wirebonding				<td> Создавать соединения проволочками
+<tr><td> &#9744; Schematic.UI.ShowMoreOrLessParameters	<td> Не показывать больше или меньше параметров
+<tr><td class=note> &#9744; ? System.ConstraintManager	<td> Не разрешать Constraint Manager
+<tr><td> &#9745; ? System.MBAEngine.UseOpenCascade		<td> Разрешить 3D механизм мультиплат на базе Open Cascade
+<tr><td> &#9745; System.UI.IPP.ShowUniqueID				<td> Показывать UniqueID в свойствах 
+<tr><td class=note> &#9745; UI.DisableFractalMode		<td> Панели группируются во вкладках, а не одна над другой
+<tr><td class=note> &#9744; UI.PanelToDoList			<td> Не показывать ToDo List панель (не пользуюсь)
+<tr><td> &#9744; UI.UseActiveBar						<td> Не показывать ActiveBar в рабочей области
 
 <!--  System - View  —————————————————————————————————————————————————————————-->
-<tr><th colspan=3> <hr>
+<tr><th colspan=2> <hr>
 <tr><th colspan=2> System &ndash; View
 
 <tr><th class=subhead colspan=2> Desktop
+<tr><td> &#9745; Autosave desktop
+<tr><td> &#9745; Restore open documents
 
 <tr><th class=subhead colspan=2> Popup Panels
-<tr><td><td> Popup delay: &nbsp;&nbsp; 0
-<tr><td><td> Hide delay: &nbsp;&nbsp; 25%
-<tr><td> &#9744;	<td> Use animation
-<tr><td> &#9744;	<td> Group documents if need
-<tr><td> &#9745;	<td> Multiple documents bar 	<td> Можно видеть заголовки всех открытыех файлов
+<tr><td> Popup delay: &nbsp;&nbsp; ~25%
+<tr><td> Hide delay: &nbsp;&nbsp; ~25%
+<tr><td> &#9744; Use animation
 
 <tr><th class=subhead colspan=2> General
- 
+<tr><td> &#9744; Hide floating panels on focus change
+<tr><td> &#9744; Remember window for each document kind
+<tr><td> &#9744; Auto show symbol and model previews
+<tr><td> &#9745; Open internet links in external Web browser
+  
 <tr><th class=subhead colspan=2> Documents Bar
+<tr><td> &#9744; Group documents if need
+<tr><td> &#9744; Use equal-width buttons
+<tr><td> &#9745; Multiline documents bar 	<td> Можно видеть заголовки всех открытых файлов
+<tr><td> &#9744; Ctrl+Tab switches to the last active documents
+<tr><td> &#9745; Close switches to the last active document
+<tr><td> &#9745; Middle click closes document tab
  
 <tr><th class=subhead colspan=2> UI Theme
-<tr><td><td> Current: &nbsp;&nbsp; Altium Light Gray	<td> Светлая тема
+<tr><td> Current: &nbsp; Altium Light Gray	<td> Светлая тема
 
 <!--  System - Account Management  ———————————————————————————————————————————-->
-<tr><th colspan=3> <hr>
+<tr><th colspan=2> <hr>
 <tr><th colspan=2> System &ndash; Account Management
 
 <tr><th class=subhead colspan=2> Altium Connection
-<tr><td><td> Would you like to connect with Altium?
-<tr><td> &bull;	<td> No, I wish to remain disconnected from Altium 
+<tr><td> Would you like to connect with Altium?
+<tr><td> &#9673; No, I wish to remain disconnected from Altium 
 
 <tr><th class=subhead colspan=2> Account Sign in
-
+<tr><td><p>
 <tr><th class=subhead colspan=2> Altium Account Management Servers
+<tr><td><p>
 
 <!--  System - Transparency  —————————————————————————————————————————————————-->
-<tr><th colspan=3> <hr>
+<tr><th colspan=2> <hr>
 <tr><th colspan=2> System &ndash; Transparency
 
 <tr><th class=subhead colspan=2> Transparency
+<tr><td> &#9745; Transparent floating windows
+<tr><td> &#9745; Dynamic transparency
+<tr><td> Highest transparency: ~90%
+<tr><td> Lowect transparency: ~10%
+<tr><td> Distance factor: ~20%  
 
 <!--  System - Navigation  ———————————————————————————————————————————————————-->
-<tr><th colspan=3> <hr>
+<tr><th colspan=2> <hr>
 <tr><th colspan=2> System &ndash; Navigation
 
-<tr><th class=subhead colspan=2> Highlight Methods <td> Подсветка объектов при навигации и перекрёстном выделении 
+<tr><th class=subhead colspan=2> Highlight Methods 
+<tr><td class=note colspan=2> Подсветка объектов при навигации и перекрёстном выделении 
 
-<tr><td> &#9745;	<td> Selecting
-<tr><td> &#9745;	<td> Zooming &nbsp;&nbsp; 75%
-<tr><td> &#9744;	<td> Connective Graph
-<tr><td> &#9745;	<td> Dimming &nbsp;&nbsp; 50%
+<tr><td> &#9744; Selecting
+<tr><td> &#9744; Connective Graph
+<tr><td> &#9745; Zooming &nbsp;&nbsp; ~80%
+<tr><td> &#9745; Dimming &nbsp;&nbsp; ~75%
 
 <tr><th class=subhead colspan=2> Objects To Display
-<tr><td> &#9745;	<td> Pins 
-<tr><td> &#9745;	<td> Net Labels
-<tr><td> &#9745;	<td> Ports
-<tr><td> &#9745;	<td> Sheet Entries
-<tr><td> &#9745;	<td> Sheet Connectors
-<tr><td> &#9745;	<td> Sheet Symbols
-<tr><td> &#9744;	<td> Graphical Lines
+<tr><td> &#9745; Pins 
+<tr><td> &#9745; Ports
+<tr><td> &#9745; Sheet Connectors
+<tr><td> &#9744; Graphical Lines
+<tr><td> &#9745; Net Labels
+<tr><td> &#9745; Sheet Entries
+<tr><td> &#9745; Sheet Symbols
 
-<tr><th class=subhead colspan=2> Cross Select Mode <td> Режим перекрёстного выделения между схемой и платой 
-<tr><td> &#9745;	<td> Cross Selection
-<tr><td> &#9744;	<td> Dimming
-<tr><td> &#9744;	<td> Zooming
-<tr><td> &#9744;	<td> Reposition selected component in PCB	<td> Выхватывает со смещением выбранный компонент
-<tr><td> &#9744;	<td> Focus document containing selection if visible
-<tr><td>	<td> Objects for cross selection
-<tr><td> &#9745;	<td> Components
-<tr><td> &#9745;	<td> Nets
-<tr><td> &#9745;	<td> Pins
+<tr><th class=subhead colspan=2> Cross Select Mode
+<tr><td class=note colspan=2> Режим перекрёстного выделения между схемой и платой 
+<tr><td> &#9745; Cross Selection
+<tr><td> &#9744; Dimming
+<tr><td> &#9744; Zooming
+<tr><td> &#9744; Reposition selected component in PCB	<td> Выхватывает со смещением выбранный компонент
+<tr><td> &#9745; Focus document containing selection if visible
+<tr><td>	Objects for cross selection
+<tr><td> &#9745; Components
+<tr><td> &#9745; Nets
+<tr><td> &#9745; Pins
 
 <!--  System - Design Insight  ———————————————————————————————————————————————-->
-<tr><th colspan=3> <hr>
+<tr><th colspan=2> <hr>
 <tr><th colspan=2> System &ndash; Design Insight
 
-<tr><td> &#9744;	<td> Enable Document Insight
-<tr><td> &#9744;	<td> Enable Project Insight
-<tr><td> &#9745;	<td> Enable Connectivity Insight
-<tr><td> &#9745;	<td> Enable Hyperlink Insight
-<tr><td><td> Mouse Hover Delay: &nbsp;&nbsp; 1s
+<tr><td> &#9744; Enable Document Insight		<td class=note> У меня не показывает платы 
+<tr><td> &#9744; Enable Project Insight			<td class=note> У меня не показывает платы
+<tr><td> &#9745; Enable Connectivity Insight
+<tr><td> &#9745; Enable Hyperlink Insight
+<tr><td> Mouse Hover Delay: &nbsp;&nbsp; 1s
 
 <!--  System - Project Panel  ————————————————————————————————————————————————-->
-<tr><th colspan=3> <hr>
+<tr><th colspan=2> <hr>
 <tr><th colspan=2> System &ndash; Project Panel	<td> Нужна перезагрузка для некоторых изменений
 
 <tr><th class=subhead colspan=2> General
-<tr><td> &#9744;	<td> Show VCS status
-<tr><td> &#9744;	<td> Show document position in project	<td> Показывает файлы в виде Schematic.SchDoc(1)
-<tr><td> &#9745;	<td> Show full patch information in hint
-<tr><td> &#9744;	<td> Show Automatic Sheet Numbering		<td> Показывает файлы в виде [1]Schematic.SchDoc 
-<tr><td> &#9745;	<td> Show Components and Nets folders
+<tr><td> &#9744; Show VCS status
+<tr><td> &#9744; Show document position in project	<td> Показывает файлы в виде Schematic.SchDoc(1)
+<tr><td> &#9745; Show full patch information in hint
+<tr><td> &#9744; Show Automatic Sheet Numbering		<td> Показывает файлы в виде [1]Schematic.SchDoc 
+<tr><td> &#9745; Show Components and Nets folders
 
 <tr><th class=subhead colspan=2> File View
-<tr><td> &#9744;	<td> Show Project Structure		<td>
-<tr><td> &#9744;	<td> Show Document Structure	<td> Меняет имя папок в панели Projects на Source Document
+<tr><td> &#9744; Show Project Structure		<td>
+<tr><td> &#9744; Show Document Structure	<td> Меняет имя папок в панели Projects на Source Document
 
 <tr><th class=subhead colspan=2> Document Grouping
-<tr><td>			<td> Do not group
+<tr><td> <td> Do not group
 <tr><td>			<td> By class
 <tr><td> &bull;		<td> By document type
 
